@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facemanjay Studio 🎶</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #ffcc00;
+      font-size: 2.5em;
+    }
+    .links a {
+      display: block;
+      margin: 10px;
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .links a:hover {
+      color: #ffffff;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎧 Welcome to Facemanjay Studio 🎶</h1>
+  <p>Where street vibes meet pure creativity.</p>
+  <div class="links">
+    <a href="https://open.spotify.com/user/31idd5bu2fq2wy6vt4kxh2wcom5e" target="_blank">🎵 Listen on Spotify</a>
+    <a href="https://audiomack.com/faceman664" target="_blank">🔥 Audiomack</a>
+    <a href="https://www.tiktok.com/@fmpapaya" target="_blank">🎥 TikTok</a>
+    <a href="https://wa.me/message/BXT4QI5N3F6PJ1" target="_blank">💬 WhatsApp</a>
+  </div>
+  <footer>© 2025 Facemanjay Studio. All rights reserved.</footer>
+</body>
+</html>
+# 🎧 Facemanjay Studio  
+
+Welcome to **Facemanjay Studio** 🎶  
+A creative space where street vibes meet pure passion for music and art.  
+
+## 🔗 Connect with me
+- [Spotify](https://open.spotify.com/user/31idd5bu2fq2wy6vt4kxh2wcom5e)  
+- [Audiomack](https://audiomack.com/faceman664)  
+- [TikTok](https://www.tiktok.com/@fmpapaya)  
+- [WhatsApp](https://wa.me/message/BXT4QI5N3F6PJ1)  
+
+## ⚡ About
+This is the official studio repo of **Facemanjay**, hosting music, vibes, and digital creations.  
+Stay tuned for updates, drops, and collaborations!  
+
+---
+© 2025 Facemanjay Studio
+MIT License
+
+Copyright (c) 2025 Facemanjay
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
